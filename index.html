@@ -6,9 +6,9 @@
   <title>EMotorad X</title>
   <meta name="description" content="EMotorad sales check-in">
   <meta name="theme-color" content="#0c0c0d">
-  <link rel="manifest" href="manifest.webmanifest?v=4">
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=5">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=5">
+  <link rel="manifest" href="manifest.webmanifest?v=5">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=6">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=6">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="EMotorad X">
@@ -16,20 +16,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
   <script>
-    // The real app (Google Apps Script). Opened straight away when launched from the home-screen icon.
-    var APP_URL = 'https://script.google.com/macros/s/AKfycbyoLFPTrFFEsgZafZFaY6TzAfPfE7Pstic_171kuDbEaG1heEFWT7HRp3Azwj2UCfji/exec';
+    // The real app (its screens on GitHub Pages). Opened straight away when launched from the home-screen icon.
+    var APP_URL = 'https://kamalmotiani-code.github.io/emx/';
     var LAUNCHED_AS_APP = /[?&]source=app\b/.test(location.search) ||
       (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
     if (LAUNCHED_AS_APP) location.replace(APP_URL);
   </script>
   <style>
-    :root { --bg: #f6f8fb; --text: #111111; --muted: #64748b; --accent: #2e844a; --card: #fff; --line: #e8edf3; }
+    :root { --bg: #f6f8fb; --text: #111111; --muted: #64748b; --accent: #ff6b2b; --card: #fff; --line: #e8edf3; }
     * { box-sizing: border-box; }
     body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
            font-family: Figtree, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
            display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
     main { width: 100%; max-width: 420px; text-align: center; }
-    .logo { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 30px rgba(0,0,0,.25); }
+    .logo { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 30px rgba(0,0,0,.12); }
     h1 { font-size: 34px; font-weight: 800; margin: 18px 0 4px; letter-spacing: -.01em; }
     h1 span { color: var(--accent); }
     .sub { color: var(--muted); margin: 0 0 28px; }
@@ -46,7 +46,7 @@
 </head>
 <body>
   <main>
-    <img class="logo" src="icon-192.png?v=5" alt="EMotorad X">
+    <img class="logo" src="icon-192.png?v=6" alt="EMotorad X">
     <h1>EMotorad <span>X</span></h1>
     <p class="sub">EMotorad sales check-in</p>
 
